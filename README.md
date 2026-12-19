@@ -4,11 +4,11 @@ The primary purpose of this project is to act as a workshop for learning Databas
 It covers Linux, SSH, SQL Databases, APIs, and HTTP requests from Python using the requests module.
 
 The course is broken into five modules, each focused around a specific topic:
-Session 1: Linux Ubuntu Server and OpenSSH Setup
-Session 2: PostgreSQL Setup via SSH and Basic SQL Queries
-Session 3: FastAPI Setup and Writing Basic GET requests
-Session 4: Further API work adding POST, PUT, and DELETE requests
-Session 5: Securing the System with Environment Variables, API Keys, and Atomic Payouts
+* Session 1: Linux Ubuntu Server and OpenSSH Setup
+* Session 2: PostgreSQL Setup via SSH and Basic SQL Queries
+* Session 3: FastAPI Setup and Writing Basic GET requests
+* Session 4: Further API work adding POST, PUT, and DELETE requests
+* Session 5: Securing the System with Environment Variables, API Keys, and Atomic Payouts
 
 Each module contains a readme file, which acts as the basic instructions and lecture for the module, it also contains a description of the challenges for that module. In addition to that, a git 'checkpoint' of the state of the files at the time of completion by myself exists, split into Client and Server folders. As necessary, modules also contain additional scripts that can be used to reset the module. Instructions for each particular module may be found at the end of this README. 
 
