@@ -17,8 +17,8 @@ This workshop can be worked through solo or with a team. It presupposes basic kn
 Other than the Python knowledge, you will need no outside knowledge to complete the Easy challenges in each Lecture. Mediums may require additional searching or problem solving. Problems labeled as Challenging are an additional challenge that you are not expected to complete, however you may choose to attempt them if you wish. Lecture content will not be enough to complete these and you will need to do your own digging to solve them.
  
 **Reset Instructions**
-Session 1:
-Session 2:
-Session 3:
-Session 4:
-Session 5:
+* Session 1:
+* Session 2:
+* Session 3:
+* Session 4:
+* Session 5:
