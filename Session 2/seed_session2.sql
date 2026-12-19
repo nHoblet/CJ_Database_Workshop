@@ -19,8 +19,9 @@ CREATE TABLE bounties (
     claimed_by TEXT
 );
 
+-- SERIAL PRIMARY KEY lets PostgreSQL auto-increment id on INSERT (needed for Session 4 POST /sightings)
 CREATE TABLE sightings (
-    id INT,
+    id SERIAL PRIMARY KEY,
     planet TEXT,
     target TEXT,
     date TEXT
@@ -44,5 +45,6 @@ INSERT INTO bounties (name, reward, claimed, claimed_by) VALUES
     ('Augustulus',  200, TRUE,  'Odoacer'),
     ('Aetius',      300, FALSE, NULL);
 
-INSERT INTO sightings (id, planet, target, date) VALUES
-    (1, 'Terminus', 'Augustulus', '12/18/2026');
+-- id is omitted because SERIAL PRIMARY KEY assigns 1 automatically
+INSERT INTO sightings (planet, target, date) VALUES
+    ('Terminus', 'Augustulus', '12/18/2026');
