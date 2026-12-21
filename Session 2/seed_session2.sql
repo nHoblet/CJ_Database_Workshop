@@ -45,6 +45,20 @@ INSERT INTO bounties (name, reward, claimed, claimed_by) VALUES
     ('Augustulus',  200, TRUE,  'Odoacer'),
     ('Aetius',      300, FALSE, NULL);
 
--- id is omitted because SERIAL PRIMARY KEY assigns 1 automatically
+-- id is omitted because SERIAL PRIMARY KEY assigns 1..15 automatically
 INSERT INTO sightings (planet, target, date) VALUES
-    ('Terminus', 'Augustulus', '12/18/2026');
+    ('Terminus', 'Augustulus', '12/18/2026'),
+    ('Bulwark',  'Ricimir',    '12/01/2026'),
+    ('Tranitor', 'Basillicus', '12/03/2026'),
+    ('Aeternia', 'Aetius',     '12/05/2026'),
+    ('Terminus', 'Ricimir',    '12/07/2026'),
+    ('Bulwark',  'Augustulus', '12/09/2026'),
+    ('Tranitor', 'Ricimir',    '12/10/2026'),
+    ('Aeternia', 'Basillicus', '12/12/2026'),
+    ('Terminus', 'Basillicus', '12/13/2026'),
+    ('Bulwark',  'Aetius',     '12/14/2026'),
+    ('Terminus', 'Ricimir',    '12/15/2026'),
+    ('Tranitor', 'Aetius',     '12/16/2026'),
+    ('Aeternia', 'Ricimir',    '12/17/2026'),
+    ('Bulwark',  'Basillicus', '12/19/2026'),
+    ('Terminus', 'Aetius',     '12/20/2026');
