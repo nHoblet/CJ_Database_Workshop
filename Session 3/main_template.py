@@ -1,5 +1,4 @@
 import os
-from dotenv import load_dotenv
 from fastapi import FastAPI, Depends, Header, HTTPException
 from pydantic import BaseModel, Field
 import psycopg
@@ -9,20 +8,13 @@ app = FastAPI()
 
 #Used when creating a psycopg connection to the PostgreSQL Database
 def helper_get_config():
-    """Read settings from the .env file / environment and return them as a dict."""
-    load_dotenv()
-    config = {
-        "host": os.getenv("DB_HOST", "127.0.0.1"),
-        "port": os.getenv("DB_PORT", "5432"),
-        "dbname": os.getenv("DB_NAME"),
-        "user": os.getenv("DB_USER"),
-        "password": os.getenv("DB_PASSWORD"),
-        "api_key": os.getenv("IMPERIAL_API_KEY"),
+    return {
+        "host": "127.0.0.1",
+        "port": "5432",
+        "dbname": "mydb",
+        "user": "myuser",
+        "password": "mypassword",
     }
-    for name in ("dbname", "user", "password"):
-        if not config[name]:
-            raise RuntimeError(f"Missing setting for '{name}'. Check your .env file.")
-    return config
 
 #Used to create a new connection to PostgreSQL 
 def helper_get_connection():
@@ -53,7 +45,7 @@ In the future if we want to practice hacking a database like this we can change 
 '''
 
 def helper_run_select(sql, params=()):
-    with helper_get_connection as connection:
+    with helper_get_connection() as connection:
         cursor = connection.cursor()
         cursor.execute(sql, params)
         return cursor.fetchall()
