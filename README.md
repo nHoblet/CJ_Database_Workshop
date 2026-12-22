@@ -1,4 +1,4 @@
-# CyberJacks Database Workshops 
+# CyberJacks Database Workshop
 
 The primary purpose of this project is to act as a workshop for learning database creation and administration, starting from two computers, one that you'll use as a client and a second that you'll use as a server.
 It covers Linux, SSH, SQL Databases, APIs, and HTTP requests from Python using the requests module.
